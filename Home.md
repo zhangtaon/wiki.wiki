@@ -4,10 +4,13 @@
 
 [webpack](https://webpack.github.io/)
 
+[sass](https://sass-lang.com/guide)
+
+[es6](http://es6.ruanyifeng.com/)
+
 [React](https://reactjs.org/)
 
 [Ant Design](https://ant.design/index-cn)
 
 [Ant Design Mobile](https://mobile.ant.design/index-cn)
 
-[sass](https://sass-lang.com/guide)
