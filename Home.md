@@ -13,13 +13,13 @@
 
     react-native   283,517
     antd-mobile     11,022 
-    weex-vue-framework 270
+    weex-ui            817
 
     antDesign 支持情况 react angular vue
     antDesign Mobile 支持情况 react angular
     element-ui 支持vue
     iview 支持vue
-    weex-vue-framework （mobile开发框架）支持vue
+    weex-ui （mobile开发框架）支持vue
 
 [webpack](https://webpack.github.io/)
 
