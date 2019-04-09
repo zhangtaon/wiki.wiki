@@ -2,6 +2,11 @@
 
 ## 技术栈
 
+    截止目前npm每周下载量react为5,363,959 vue为970,385 angular为440,213 antDesign为223,006 antd-mobile为11,022 element-ui为115,068 weex-vue-framework为270
+
+    antDesign 支持情况 react angular vue
+    antDesign Mobile 支持情况 react angular
+
 [webpack](https://webpack.github.io/)
 
 [sass](https://sass-lang.com/guide)
