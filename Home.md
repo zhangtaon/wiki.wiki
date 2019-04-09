@@ -6,10 +6,13 @@
     react        5,363,959 
     vue            970,385 
     angular        440,213 
+
     antDesign      223,006 
-    antd-mobile     11,022 
     element-ui     115,068 
     iview           17,918
+
+    react-native   283,517
+    antd-mobile     11,022 
     weex-vue-framework 270
 
     antDesign 支持情况 react angular vue
