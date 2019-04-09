@@ -16,7 +16,7 @@
 
 ## 脚手架功能预览
 
- bable解析es6
+ babel解析es6
 
  解析sass
 
