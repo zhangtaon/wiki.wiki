@@ -14,6 +14,10 @@
 
 [Ant Design Mobile](https://mobile.ant.design/index-cn)
 
+## 技术储备demo
+
+  列表、详情、弹框、表单
+
 ## 脚手架功能预览
 
  babel解析es6
