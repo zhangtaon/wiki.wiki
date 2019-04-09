@@ -14,3 +14,26 @@
 
 [Ant Design Mobile](https://mobile.ant.design/index-cn)
 
+## 脚手架功能预览
+
+ bable解析es6
+
+ 解析sass
+
+ 处理图片
+
+ 合并压缩js
+
+ hash资源文件
+
+ 资源文件产出sourcemap
+
+ 热更新
+
+ 本地mock
+
+ 上线打包构建
+
+ 开发环境构建
+
+ 
