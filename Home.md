@@ -16,7 +16,7 @@
     antDesign Mobile 支持情况 react angular
     element-ui 支持vue
     iview 支持vue
-    weex-vue-framework 支持vue
+    weex-vue-framework （mobile开发框架）支持vue
 
 [webpack](https://webpack.github.io/)
 
