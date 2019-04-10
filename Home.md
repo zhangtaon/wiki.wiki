@@ -2,24 +2,31 @@
 
 ## 技术栈
 
-    截止目前npm每周下载量
-    react        5,363,959 
-    vue            970,385 
-    angular        440,213 
+    截止目前npm每周下载量与cnpm（国内淘宝镜像）的一个对比
+name | npm下载量 | cnpm下载量
+-|-:|-:
+react       | 5,363,959 | 56,521 |
+vue         | 970,385   | 81,769 |
+angular     | 440,213   | 1,559 |
 
-    antDesign      223,006 
-    element-ui     115,068 
-    iview           17,918
+vue技术栈 | 应用场景 | npm下载量 | cnpm下载量
+-|-|-:|-:
+element-ui  | pc | 115,615   | 48,436  
+ant-design-vue | pc |6,341 |16,212     
+iview       | pc |18,617    | 11,121
+weex-toolkit| 移动 |2,798     | 1,154
 
-    react-native   283,517
-    antd-mobile     11,022 
-    weex-ui            817
+react技术栈 | 应用场景 | npm下载量 | cnpm下载量
+-|-|-:|-:
+react-native| 移动 | 283,862   | 12,948
+antd   | pc |214,530   |  32,748    
+antd-mobile | 移动 | 11,515    | 8,706
 
-    antDesign 支持情况 react angular vue
-    antDesign Mobile 支持情况 react angular
-    element-ui 支持vue
-    iview 支持vue
-    weex-ui （mobile开发框架）支持vue
+
+    npm得出pc部分推荐react+antd；移动推荐reactNative
+    cnpm国内镜像看得出pc部分推荐vue+elementUI；但移动端仍然是推荐reactNative
+    从开发人员技能一致上推荐pc react+antd 移动reactNative
+    如果移动端需求不多，或要求不高的情况，依据国情可以考虑pc使用vue+elementUI 移动weex
 
 [webpack](https://webpack.github.io/)
 
