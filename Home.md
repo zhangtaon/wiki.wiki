@@ -27,6 +27,7 @@ antd-mobile | 移动 | 11,515    | 8,706
     cnpm国内镜像看得出pc部分推荐vue+elementUI；但移动端仍然是推荐reactNative、antd-mobile
     从开发人员技能一致上推荐pc react+antd 移动reactNative、antd-mobile
     如果移动端需求不多，或要求不高的情况，依据国情可以考虑pc使用vue+elementUI 移动weex
+    从社区方面react社区资源丰富，vue处于迅速崛起阶段
 
 [webpack](https://webpack.github.io/)
 
