@@ -26,6 +26,7 @@ antd-mobile | 移动 | 11,515    | 8,706
     npm得出pc部分推荐react+antd；移动推荐reactNative、antd-mobile
     cnpm国内镜像看得出pc部分推荐vue+elementUI；但移动端仍然是推荐reactNative、antd-mobile
     从开发人员技能一致上推荐pc react+antd 移动reactNative、antd-mobile
+
     如果移动端需求不多，或要求不高的情况，依据国情可以考虑pc使用vue+elementUI 移动weex
 
     从社区方面react社区资源丰富，vue处于迅速崛起阶段
@@ -72,4 +73,8 @@ antd-mobile | 移动 | 11,515    | 8,706
 
  构建分离
 
- ## 后期前端成熟后，node拆分一些业务模块进行开发，向微服务发展
+ ## 大前端架构node开发两种策略
+
+ 1.BFF（Backend for Frontends）架构，服务端设计的API接口面向通用的服务，不需要面向UI，各种端的UI差异，由BFF层负责适配。可以让后端更加专注于业务逻辑和数据服务
+
+ 2.拆分一些业务模块进行开发（微服务的理念）
