@@ -54,3 +54,29 @@ tooltip
     .el-tooltip__popper.video-detail.tip {
         background: rgba(154, 162, 177, 0.95);
     }
+### 3.定制覆盖elementUI table表格组件 隔行换色样式 
+    //隔行交替颜色 start---
+    .el-table th,
+    .el-table tr {
+        background-color: transparent;
+    }
+    //表格每行下边框
+    .el-table td,
+    .el-table th.is-leaf {
+        border-bottom: 1px solid #7ac0ff;
+    }
+    //基数行颜色区分
+    .el-table td,
+    .el-table th {
+     // background-color: rgba(72, 146, 250, 0.2);
+        background: rgba(58, 69, 82, 0.5);
+    }
+    //所有行颜色
+    .el-table--striped .el-table__body tr.el-table__row--striped td {
+        background: transparent;
+    }
+    //隔行交替颜色 end---
+### 3.定制覆盖elementUI table表格组件  鼠标滑过高亮控制
+    .el-table--enable-row-hover .el-table__body tr:hover > td {
+        background: rgba(135, 179, 241, 0.5);
+    }
