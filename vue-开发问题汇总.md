@@ -80,7 +80,7 @@ tooltip
     .el-table--enable-row-hover .el-table__body tr:hover > td {
         background: rgba(135, 179, 241, 0.5);
     }
-### 4.表格相关
+### 4.表格相关样式覆盖
 
     .el-table {
         font-size: 14px;
@@ -90,8 +90,8 @@ tooltip
             border: none;
           }
         }
-      }
-      .el-table,
-      .el-table__expanded-cell {
+    }
+    .el-table,
+    .el-table__expanded-cell {
         background-color: transparent;
-      }
+    }
